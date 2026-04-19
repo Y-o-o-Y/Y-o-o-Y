@@ -1,1 +1,1 @@
-example example hello
+Here are some self-initial projects for quantitative finance 
